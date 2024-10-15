@@ -1,1 +1,0 @@
-If you encounter any issues during testing, please register them in the issue tracker.

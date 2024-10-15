@@ -1,0 +1,1 @@
+Please follow the template when writing issues.
